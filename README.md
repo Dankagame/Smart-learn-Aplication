@@ -14,6 +14,7 @@
 - **Production Live URL:** http://smartlearn-alb-521972676.us-east-1.elb.amazonaws.com (Application Load Balancer)
 - **Liveness Endpoint:** http://smartlearn-alb-521972676.us-east-1.elb.amazonaws.com/health
 - **Readiness Probe:** http://smartlearn-alb-521972676.us-east-1.elb.amazonaws.com/ready
+- **Demo Video:** [Watch the Summative Demo Video on YouTube](https://youtu.be/rCw1JEfzbkk?si=km4WZ8we9D352lH2)
 - **AWS Region:** `us-east-1` (N. Virginia)
 
 ---
